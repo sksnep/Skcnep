@@ -9,4 +9,4 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
   toggle.setAttribute('aria-expanded', 'false');
 }));
 document.querySelector('#year').textContent = new Date().getFullYear();
-// Before publishing, replace YOUR_EMAIL@example.com in index.html with your preferred contact address.
+// Contact email is configured in index.html.
